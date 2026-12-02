@@ -1,0 +1,5 @@
+source = "en"
+target = "it"
+chrome_path = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+copy_timeout_ms = 700
+translation_timeout_ms = 10000

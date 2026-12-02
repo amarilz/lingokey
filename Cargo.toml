@@ -1,0 +1,21 @@
+[package]
+name = "quicktranslate"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1"
+arboard = "3"
+chromiumoxide = "0.7"
+enigo = "0.2"
+futures = "0.3"
+global-hotkey = "0.6"
+objc2-app-kit = { version = "0.3", default-features = false, features = ["NSPasteboard", "std"] }
+serde = { version = "1", features = ["derive"] }
+tokio = { version = "1", features = ["full"] }
+toml = "0.8"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+unicode-segmentation = "1"
+url = "2"
+winit = "0.30"
