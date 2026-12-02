@@ -31,7 +31,11 @@ fn main() -> Result<()> {
         [mode] if mode == "--hammerspoon" => {
             tokio::runtime::Runtime::new()?.block_on(run_hammerspoon())
         }
-        _ => bail!("Usage: lingokey [--hammerspoon]"),
+        [mode] if mode == "--version" || mode == "-V" => {
+            println!("{}", env!("CARGO_PKG_VERSION"));
+            Ok(())
+        }
+        _ => bail!("Usage: lingokey [--hammerspoon | --version]"),
     }
 }
 

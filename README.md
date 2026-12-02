@@ -33,3 +33,13 @@ Selected text is sent to Google Translate. If Google shows a consent screen, Lin
 ## Tests
 
 Run `cargo test --release --locked` for local tests. Run `cargo test --release --locked -- --ignored` for the live test, which sends sample text to Google Translate through Chrome.
+
+## Releases
+
+Prebuilt archives for Apple Silicon and Intel Macs are published on the [GitHub Releases](https://github.com/amarilz/lingokey/releases) page. Extract the archive and install the `lingokey` binary in `~/.cargo/bin`. Keep `config.toml` and `hammerspoon.lua` in the same directory if you use Hammerspoon. For native mode, run the command from the directory containing `config.toml`.
+
+For a new release, edit `VERSION` and run `make sync-version`. Commit `VERSION`, `Cargo.toml`, and `Cargo.lock` together. Check the installed version with `lingokey --version`.
+
+The Release workflow runs on pushes to `main` and can be dispatched manually from `main`. It tests and packages both macOS targets, creates the `v<version>` tag, and publishes the archives with release notes. An already published version is skipped.
+
+Run `make release` to package your Mac's architecture locally in `dist/`. Use `make release-all` to package both architectures when both Rust targets are installed.

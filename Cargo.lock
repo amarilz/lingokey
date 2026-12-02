@@ -1457,6 +1457,27 @@ dependencies = [
 ]
 
 [[package]]
+name = "lingokey"
+version = "1.0.0"
+dependencies = [
+ "anyhow",
+ "arboard",
+ "chromiumoxide",
+ "enigo",
+ "futures",
+ "global-hotkey",
+ "objc2-app-kit 0.3.2",
+ "serde",
+ "tokio",
+ "toml",
+ "tracing",
+ "tracing-subscriber",
+ "unicode-segmentation",
+ "url",
+ "winit",
+]
+
+[[package]]
 name = "linux-raw-sys"
 version = "0.4.15"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2094,27 +2115,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e660451e55124f798a69a5af3f49ccfbefbd41910eefd25caf2393e1f3473ec1"
 dependencies = [
  "memchr",
-]
-
-[[package]]
-name = "lingokey"
-version = "0.1.0"
-dependencies = [
- "anyhow",
- "arboard",
- "chromiumoxide",
- "enigo",
- "futures",
- "global-hotkey",
- "objc2-app-kit 0.3.2",
- "serde",
- "tokio",
- "toml",
- "tracing",
- "tracing-subscriber",
- "unicode-segmentation",
- "url",
- "winit",
 ]
 
 [[package]]
