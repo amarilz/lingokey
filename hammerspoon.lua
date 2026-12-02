@@ -1,6 +1,6 @@
 local root = debug.getinfo(1, "S").source:sub(2):match("^(.*)/[^/]+$")
-local binary = (os.getenv("CARGO_HOME") or os.getenv("HOME") .. "/.cargo") .. "/bin/quicktranslate"
-local log = hs.logger.new("quicktranslate")
+local binary = (os.getenv("CARGO_HOME") or os.getenv("HOME") .. "/.cargo") .. "/bin/lingokey"
+local log = hs.logger.new("lingokey")
 local worker
 local ready = false
 local busy = false

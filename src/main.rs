@@ -31,7 +31,7 @@ fn main() -> Result<()> {
         [mode] if mode == "--hammerspoon" => {
             tokio::runtime::Runtime::new()?.block_on(run_hammerspoon())
         }
-        _ => bail!("Usage: quicktranslate [--hammerspoon]"),
+        _ => bail!("Usage: lingokey [--hammerspoon]"),
     }
 }
 

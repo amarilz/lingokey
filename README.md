@@ -16,11 +16,11 @@ dofile("/absolute/path/to/lingokey/hammerspoon.lua")
 
 Grant Hammerspoon Accessibility permission. Select text, press and release **⌘ + `\`**, and wait for “Translation copied.” Paste with **⌘V**. To change the shortcut, edit the binding in `hammerspoon.lua`.
 
-Hammerspoon runs the `quicktranslate` executable from `~/.cargo/bin`, or from `$CARGO_HOME/bin` if `CARGO_HOME` is set in its environment. It simulates **⌘C** and passes the clipboard change count to the translation service. If you copy something else while a translation is running, LingoKey preserves the newer clipboard contents.
+Hammerspoon runs the `lingokey` executable from `~/.cargo/bin`, or from `$CARGO_HOME/bin` if `CARGO_HOME` is set in its environment. It simulates **⌘C** and passes the clipboard change count to the translation service. If you copy something else while a translation is running, LingoKey preserves the newer clipboard contents.
 
 ## Native mode
 
-From the repository directory, run `quicktranslate` to register **⌘⇧Y** directly. Grant Accessibility permission to the terminal or the executable as prompted. Use one shortcut integration at a time.
+From the repository directory, run `lingokey` to register **⌘⇧Y** directly. Grant Accessibility permission to the terminal or the executable as prompted. Use one shortcut integration at a time.
 
 ## How translation works
 
